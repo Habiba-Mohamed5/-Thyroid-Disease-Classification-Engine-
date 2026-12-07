@@ -12,3 +12,12 @@ An end-to-end Machine Learning solution designed to classify multi-class thyroid
 ## 📂 Project Structure
 - `pattern (1).ipynb`: Fully documented Jupyter Notebook covering EDA, pipeline design, training, and evaluation.
 - `thyroid_xgboost_model.pkl`: Serialized production-ready model weights generated using `joblib`.
+
+
+## 🛠️ How to run
+
+```bash
+pip install -r requirements.txt
+jupyter notebook "pattern (1).ipynb"
+# run the notebook end to end: EDA, pipeline, training, evaluation
+```
